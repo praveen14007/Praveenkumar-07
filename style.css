@@ -1,0 +1,33 @@
+/* h1{
+    color: red;
+}
+p{
+    color: blue;
+}
+button{
+    color:rgb(64, 224, 99);
+}
+body{
+    background-color: rgb(176, 127, 255);
+}
+button{
+    background-color: #00ff00;
+} */
+ *{
+    color:brown;
+ }
+ /* h1{
+    color:blueviolet;
+ } */
+ button{
+    color:chartreuse;
+ }
+ #headingone{
+    color:aqua;
+ }
+ #headingtwo{
+    color:darkgoldenrod;
+ }
+ .myClass{
+    color:mediumvioletred;
+ }
